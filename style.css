@@ -9,7 +9,7 @@
 
 body {
   margin: 0;
-  font-family: 'MyFont', sans-serif;
+  font-family: 'MyFont',
   background-image: url("images/cat3.jpg");
   background-size: cover;
   background-position: center;
@@ -115,3 +115,4 @@ body.vote-page {
 .restart-button:hover {
   background-color: #777;
 }
+
