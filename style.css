@@ -1,0 +1,117 @@
+@font-face {
+  font-family: 'MyFont';
+  src: url('fonts/lemonmilk.otf') format('opentype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+
+
+body {
+  margin: 0;
+  font-family: 'MyFont', sans-serif;
+  background-image: url("images/cat3.jpg");
+  background-size: cover;
+  background-position: center;
+  color: #c7985a;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.container {
+  text-align: center;
+  padding: 2rem;
+  
+}
+
+header h1 {
+  font-size: 64px;
+  margin-bottom: 0.5rem;
+}
+
+header p {
+  font-size: 32px;
+  color: #f0eae1;
+}
+
+.main-image {
+  max-width: 100%;
+  height: auto;
+  border-radius: 16px;
+  margin: 2rem 0;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.vote-button {
+  display: inline-block;
+  padding: 1rem 2rem;
+  background-color: #44102a;
+  color: rgb(243, 200, 200);
+  border: none;
+  border-radius: 9999px;
+  font-family: 'MyFont';
+  font-size: 1rem;
+  text-decoration: none;
+  transition: background-color 0.2s ease-in-out;
+}
+
+.vote-button:hover {
+  background-color: #ff409f;
+}
+
+footer {
+  margin-top: 1000px;
+  font-size: 0.9rem;
+  color: #aaa;
+}
+
+
+.vote-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 2rem;
+  flex-wrap: wrap;
+  margin-top: 2rem;
+}
+
+body.vote-page {
+  background: #f3f1ed; 
+}
+
+.vote-img {
+  width: 300px;
+  height: auto;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.vote-img:hover {
+  transform: scale(1.05);
+}
+
+.vs-text {
+  font-size: 2rem;
+  font-weight: bold;
+  color: #888;
+}
+
+.restart-button {
+  display: inline-block;
+  margin-top: 2rem;
+  padding: 1rem 2rem;
+  background-color: #999;
+  color: white;
+  text-decoration: none;
+  font-size: 1rem;
+  border-radius: 9999px;
+  transition: background-color 0.2s ease;
+}
+
+.restart-button:hover {
+  background-color: #777;
+}
